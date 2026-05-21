@@ -1,0 +1,109 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/C:/Program%20Files/apache-maven-3.9.11-bin%20(1)/apache-maven-3.9.11/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.finance:finance-advisor >---------------------
+[INFO] Building Personal Finance and Investment Advisor System 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.2:run (default-cli) > test-compile @ finance-advisor >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ finance-advisor ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 8 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ finance-advisor ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ finance-advisor ---
+[INFO] skip non existing resourceDirectory C:\Users\kawsi\Music\Proj\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ finance-advisor ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.2.2:run (default-cli) < test-compile @ finance-advisor <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.2:run (default-cli) @ finance-advisor ---
+[INFO] Attaching agents: []
+Starting FinanceAdvisor Web Server...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.2)
+
+2026-03-14 12:46:43 - Starting FinanceApplication using Java 24.0.1 with PID 9792 (C:\Users\kawsi\Music\Proj\target\classes started by kawsi in C:\Users\kawsi\Music\Proj)
+2026-03-14 12:46:43 - Running with Spring Boot v3.2.2, Spring v6.1.3
+2026-03-14 12:46:43 - No active profile set, falling back to 1 default profile: "default"
+2026-03-14 12:46:44 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-14 12:46:44 - Finished Spring Data repository scanning in 143 ms. Found 8 JPA repository interfaces.
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.apache.tomcat.jni.Library in an unnamed module (file:/C:/Users/kawsi/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.18/tomcat-embed-core-10.1.18.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+2026-03-14 12:46:46 - Tomcat initialized with port 8084 (http)
+2026-03-14 12:46:46 - Starting service [Tomcat]
+2026-03-14 12:46:46 - Starting Servlet engine: [Apache Tomcat/10.1.18]
+2026-03-14 12:46:46 - Initializing Spring embedded WebApplicationContext
+2026-03-14 12:46:46 - Root WebApplicationContext: initialization completed in 2458 ms
+2026-03-14 12:46:46 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-14 12:46:46 - HHH000412: Hibernate ORM core version 6.4.1.Final
+2026-03-14 12:46:46 - HHH000026: Second-level cache disabled
+2026-03-14 12:46:46 - HikariPool-1 - Starting...
+2026-03-14 12:46:47 - HikariPool-1 - Added connection org.sqlite.jdbc4.JDBC4Connection@59c43561
+2026-03-14 12:46:47 - HikariPool-1 - Start completed.
+2026-03-14 12:46:47 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-14 12:46:49 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-14 12:46:49 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-14 12:46:50 - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-14 12:46:51 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-14 12:46:51 - 
+
+Using generated security password: eb28b9a5-b4dc-4a9a-a0fb-94ffb47f0509
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-03-14 12:46:51 - Adding welcome page: class path resource [static/index.html]
+2026-03-14 12:46:52 - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@684aac7, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@3c638904, org.springframework.security.web.context.SecurityContextHolderFilter@6c988822, org.springframework.security.web.header.HeaderWriterFilter@772dfe03, org.springframework.web.filter.CorsFilter@2e8828b5, org.springframework.security.web.authentication.logout.LogoutFilter@3ad43c37, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@2b465e1a, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6ceb953, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@564519de, org.springframework.security.web.access.ExceptionTranslationFilter@73a91b68, org.springframework.security.web.access.intercept.AuthorizationFilter@20865ff2]
+2026-03-14 12:46:52 - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-03-14 12:46:52 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-14 12:46:52 - HikariPool-1 - Shutdown initiated...
+2026-03-14 12:46:52 - HikariPool-1 - Shutdown completed.
+2026-03-14 12:46:52 - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-03-14 12:46:52 - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8084 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8084 or configure this application to listen on another port.
+
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  13.539 s
+[INFO] Finished at: 2026-03-14T12:46:52+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.2:run (default-cli) on project finance-advisor: Process terminated with exit code: 1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

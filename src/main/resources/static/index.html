@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <!-- Progressive Web App Settings -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#07090E">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="apple-touch-icon" href="icons/icon-192x192.png">
+    
+    <title>Finance Advisor AI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated background -->
+    <div class="bg-animation">
+        <div class="bg-orb orb-1"></div>
+        <div class="bg-orb orb-2"></div>
+        <div class="bg-orb orb-3"></div>
+    </div>
+    
+    <!-- Page Transition Overlay -->
+    <div class="page-transition" id="page-loader"></div>
+
+    <div id="app-container">
+        <!-- Auth View -->
+        <div id="auth-view" class="view active">
+            <div class="glass-panel auth-card">
+                <h1 id="auth-title">Welcome Back</h1>
+                <p id="auth-subtitle" class="subtitle">Access your AI-powered finance assistant</p>
+                
+                <form id="auth-form">
+                    <div id="register-fields" class="hidden">
+                        <div class="input-group">
+                            <label>Full Name</label>
+                            <input type="text" id="reg-name" placeholder="E.g. John Doe">
+                        </div>
+                        <div class="input-group">
+                            <label>Mobile Number</label>
+                            <input type="text" id="reg-mobile" placeholder="+1 234 567 8900">
+                        </div>
+                        <div class="input-group">
+                            <label>Date of Birth (must be 18+)</label>
+                            <input type="date" id="reg-dob" placeholder="YYYY-MM-DD">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Email Address</label>
+                        <input type="email" id="auth-email" placeholder="john@example.com" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label>Password</label>
+                        <input type="password" id="auth-password" placeholder="••••••••" required>
+                    </div>
+
+                    <button type="submit" id="submit-btn" class="btn btn-primary">
+                        <span id="submit-text">Login via Email</span>
+                    </button>
+                    
+                    <div style="margin: 5px 0; color: rgba(255,255,255,0.2); font-size: 13px; font-weight: 500;">OR</div>
+                    
+                    <button type="button" id="desktop-google-btn" class="btn btn-google">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/512px-Google_%22G%22_logo.svg.png" alt="Google" class="google-logo">
+                        <span style="font-size: 15px; font-weight: 600;">Sign in with Google</span>
+                    </button>
+                    
+                    <button type="button" id="toggle-auth-btn" class="btn-text" style="margin-top: 10px;">Don't have an account? Sign up</button>
+                </form>
+                <div id="auth-error-msg" class="error-msg"></div>
+            </div>
+        </div>
+
+        <!-- Dashboard View -->
+        <div id="dashboard-view" class="view">
+            <div class="app-layout">
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <div class="sidebar-brand">FinanceAI</div>
+                    <ul class="nav-links">
+                        <li class="active" data-target="panel-home">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                            Dashboard
+                        </li>
+                        <li data-target="panel-transactions">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                            Transactions
+                        </li>
+                        <li data-target="panel-budgets">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path><path d="M22 12A10 10 0 0 0 12 2v10z"></path></svg>
+                            Budgets
+                        </li>
+                        <li data-target="panel-invest">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                            Investments
+                        </li>
+                        <li data-target="panel-ai">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg>
+                            AI Advisor
+                        </li>
+                    </ul>
+                    <div class="sidebar-footer">
+                        <div class="user-tag">
+                            <div class="user-avatar" id="nav-avatar">U</div>
+                            <span id="user-greeting">Hi, User</span>
+                        </div>
+                        <button id="logout-btn" class="btn-text">Logout</button>
+                    </div>
+                </aside>
+
+                <!-- Main Content Panel -->
+                <main class="main-content">
+                    <!-- Dashboard Home -->
+                    <div id="panel-home" class="content-panel glass-panel active">
+                        <h2 class="section-title">Overview</h2>
+                        <div class="summary-cards">
+                            <div class="glass-panel card card-green">
+                                <h3>Total Income</h3>
+                                <div class="amount" id="total-inc">$0.00</div>
+                                <div class="card-icon">+</div>
+                            </div>
+                            <div class="glass-panel card card-red">
+                                <h3>Total Expenses</h3>
+                                <div class="amount" id="total-exp">$0.00</div>
+                                <div class="card-icon">-</div>
+                            </div>
+                            <div class="glass-panel card card-primary">
+                                <h3>Net Balance</h3>
+                                <div class="amount" id="net-bal">$0.00</div>
+                                <div class="card-icon">=</div>
+                            </div>
+                        </div>
+                        <div class="chart-container">
+                            <div class="glass-panel chart-box">
+                                <h3>Income vs Expense</h3>
+                                <canvas id="financeChart"></canvas>
+                            </div>
+                            <div class="glass-panel chart-box">
+                                <h3>Expense Breakdown</h3>
+                                <canvas id="expensePieChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Transactions Panel -->
+                    <div id="panel-transactions" class="content-panel glass-panel hidden">
+                        <div class="panel-header">
+                            <h2 class="section-title">Recent Transactions</h2>
+                        </div>
+                        <div class="list-container glass-panel" id="transaction-list">
+                            <!-- Populated via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Budgets Panel -->
+                    <div id="panel-budgets" class="content-panel glass-panel hidden">
+                        <h2 class="section-title">Monthly Budgets</h2>
+                        <div class="list-container glass-panel" id="budget-list">
+                            <!-- Populated via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Investments Panel -->
+                    <div id="panel-invest" class="content-panel glass-panel hidden">
+                        <h2 class="section-title">Portfolio Performance</h2>
+                        <div class="chart-container" style="grid-template-columns: 1fr;">
+                            <div class="glass-panel chart-box">
+                                <canvas id="portfolioChart"></canvas>
+                            </div>
+                        </div>
+                        <h3 style="margin: 30px 0 15px; font-weight: 600;">Your Assets</h3>
+                        <div class="list-container glass-panel" id="investment-list">
+                            <!-- Populated via JS -->
+                        </div>
+                    </div>
+
+                    <!-- AI Advisor Panel -->
+                    <div id="panel-ai" class="content-panel glass-panel hidden" style="height: 100%; display: flex; flex-direction: column;">
+                        <h2 class="section-title">Investment AI Advisor</h2>
+                        <div class="advisor-interface">
+                            <div class="advisor-log" id="ai-messages">
+                                <div class="msg bot-msg">Hello! I am your personal AI Finance Advisor. How can I help you optimize your wealth today?</div>
+                            </div>
+                            <div class="advisor-input">
+                                <input type="text" id="ai-query" placeholder="Ask about stocks, budgets, or savings tips..." autocomplete="off">
+                                <button class="btn btn-primary" id="send-ai-btn" style="padding: 16px 25px;">Ask AI</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </main>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('sw.js').catch(err => console.log('SW registration failed: ', err));
+            });
+        }
+    </script>
+</body>
+</html>

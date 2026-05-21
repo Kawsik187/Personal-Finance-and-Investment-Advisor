@@ -1,0 +1,632 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.finance:finance-advisor >---------------------
+[INFO] Building Personal Finance and Investment Advisor System 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ finance-advisor ---
+[INFO] Deleting C:\Users\kawsi\Music\Proj\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ finance-advisor ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 8 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ finance-advisor ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 82 source files with javac [debug release 17] to target\classes
+[INFO] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/FinancialGoalEntity.java: Some input files use or override a deprecated API.
+[INFO] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/FinancialGoalEntity.java: Recompile with -Xlint:deprecation for details.
+[INFO] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/ReportService.java: Some input files use unchecked or unsafe operations.
+[INFO] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/ReportService.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ finance-advisor ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ finance-advisor ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 7 source files with javac [debug release 17] to target\test-classes
+[INFO] Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[3,32] cannot find symbol
+  symbol:   class Transaction
+  location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[40,13] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[245,13] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[3,32] cannot find symbol
+  symbol:   class Transaction
+  location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[26,13] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.repository.TransactionRepositoryIntegrationTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[27,13] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.repository.TransactionRepositoryIntegrationTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[4,32] cannot find symbol
+  symbol:   class Transaction
+  location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[40,13] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.controller.TransactionControllerIntegrationTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[22,60] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[23,60] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[24,60] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[25,60] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[30,58] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[31,58] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[32,58] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[37,63] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[38,63] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[39,63] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[40,63] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[45,57] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[46,57] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[47,57] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[52,62] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[53,62] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[54,62] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[55,62] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[60,64] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[61,64] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[62,64] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[63,64] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[68,59] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[69,59] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[70,59] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[71,59] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[76,58] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[77,58] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[78,58] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[79,58] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[84,62] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[85,62] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[86,62] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[91,55] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[92,55] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[93,55] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[94,55] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[99,54] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[100,54] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[105,60] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[106,60] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[107,60] cannot find symbol
+  symbol:   method categorizeByDescription(java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[119,49] cannot find symbol
+  symbol:   method calculateConfidence(java.lang.String,java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[125,49] cannot find symbol
+  symbol:   method calculateConfidence(java.lang.String,java.lang.String)
+  location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[40,19] cannot find symbol
+  symbol:   method setUserId(java.lang.Long)
+  location: variable testBudget of type com.finance.model.entity.Budget
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[46,19] cannot find symbol
+  symbol:   method setAlertThreshold(int)
+  location: variable testBudget of type com.finance.model.entity.Budget
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[47,19] cannot find symbol
+  symbol:   method setActive(boolean)
+  location: variable testBudget of type com.finance.model.entity.Budget
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[69,30] cannot find symbol
+  symbol:   method findByUserId(java.lang.Long)
+  location: variable budgetRepository of type com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[72,44] cannot find symbol
+  symbol:   method getBudgetsByUserId(java.lang.Long)
+  location: variable budgetService of type com.finance.service.BudgetService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[78,43] cannot find symbol
+  symbol:   method findByUserId(java.lang.Long)
+  location: interface com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[85,30] cannot find symbol
+  symbol:   method findByUserIdAndIsActiveTrue(java.lang.Long)
+  location: variable budgetRepository of type com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[93,33] cannot find symbol
+  symbol:   method isActive()
+  location: class com.finance.model.entity.Budget
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[94,43] cannot find symbol
+  symbol:   method findByUserIdAndIsActiveTrue(java.lang.Long)
+  location: interface com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[104,30] cannot find symbol
+  symbol:   method findActiveByUserIdAndCategory(java.lang.Long,java.lang.String,java.time.LocalDate)
+  location: variable budgetRepository of type com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[112,43] cannot find symbol
+  symbol:   method findActiveByUserIdAndCategory(java.lang.Long,java.lang.String,java.time.LocalDate)
+  location: interface com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[123,39] cannot find symbol
+  symbol:   method isBudgetExceeded(long)
+  location: variable budgetService of type com.finance.service.BudgetService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[136,39] cannot find symbol
+  symbol:   method isBudgetExceeded(long)
+  location: variable budgetService of type com.finance.service.BudgetService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[150,39] cannot find symbol
+  symbol:   method isAlertThresholdExceeded(long)
+  location: variable budgetService of type com.finance.service.BudgetService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[164,39] cannot find symbol
+  symbol:   method isAlertThresholdExceeded(long)
+  location: variable budgetService of type com.finance.service.BudgetService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[177,20] cannot find symbol
+  symbol:   method setAlertThreshold(int)
+  location: variable alertBudget of type com.finance.model.entity.Budget
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[180,30] cannot find symbol
+  symbol:   method findByUserIdAndIsActiveTrue(java.lang.Long)
+  location: variable budgetRepository of type com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[188,43] cannot find symbol
+  symbol:   method findByUserIdAndIsActiveTrue(java.lang.Long)
+  location: interface com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[200,30] cannot find symbol
+  symbol:   method findByUserIdAndIsActiveTrue(java.lang.Long)
+  location: variable budgetRepository of type com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[203,44] cannot find symbol
+  symbol:   method getOverBudgetCategories(java.lang.Long)
+  location: variable budgetService of type com.finance.service.BudgetService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[208,43] cannot find symbol
+  symbol:   method findByUserIdAndIsActiveTrue(java.lang.Long)
+  location: interface com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[46,31] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[59,64] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[61,45] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[65,9] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[71,58] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[72,77] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[79,14] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[80,35] cannot find symbol
+  symbol:   method findByUserId(java.lang.Long)
+  location: variable transactionRepository of type com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[83,14] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[83,54] cannot find symbol
+  symbol:   method getTransactionsByUserId(java.lang.Long)
+  location: variable transactionService of type com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[89,48] cannot find symbol
+  symbol:   method findByUserId(java.lang.Long)
+  location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[98,18] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[98,58] cannot find symbol
+  symbol:   method getTransactionById(long)
+  location: variable transactionService of type com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[112,18] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[112,58] cannot find symbol
+  symbol:   method getTransactionById(long)
+  location: variable transactionService of type com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[128,35] cannot find symbol
+  symbol:   method getCategoryWiseSpending(long,java.lang.Object,java.lang.Object)
+  location: variable transactionRepository of type com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[132,93] incompatible types: java.time.LocalDate cannot be converted to java.time.LocalDateTime
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[139,48] cannot find symbol
+  symbol:   method getCategoryWiseSpending(long,java.lang.Object,java.lang.Object)
+  location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[147,35] cannot find symbol
+  symbol:   method getTotalByTypeAndDateRange(java.lang.Long,java.lang.String,java.time.LocalDate,java.time.LocalDate)
+  location: variable transactionRepository of type com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[151,73] incompatible types: java.time.LocalDate cannot be converted to java.time.LocalDateTime
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[156,48] cannot find symbol
+  symbol:   method getTotalByTypeAndDateRange(java.lang.Long,java.lang.String,java.time.LocalDate,java.time.LocalDate)
+  location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[164,35] cannot find symbol
+  symbol:   method getTotalByTypeAndDateRange(java.lang.Long,java.lang.String,java.time.LocalDate,java.time.LocalDate)
+  location: variable transactionRepository of type com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[168,71] incompatible types: java.time.LocalDate cannot be converted to java.time.LocalDateTime
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[173,48] cannot find symbol
+  symbol:   method getTotalByTypeAndDateRange(java.lang.Long,java.lang.String,java.time.LocalDate,java.time.LocalDate)
+  location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[181,35] cannot find symbol
+  symbol:   method getTotalByTypeAndDateRange(java.lang.Long,java.lang.String,java.time.LocalDate,java.time.LocalDate)
+  location: variable transactionRepository of type com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[183,35] cannot find symbol
+  symbol:   method getTotalByTypeAndDateRange(java.lang.Long,java.lang.String,java.time.LocalDate,java.time.LocalDate)
+  location: variable transactionRepository of type com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[187,74] incompatible types: java.time.LocalDate cannot be converted to java.time.LocalDateTime
+[INFO] 100 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.714 s
+[INFO] Finished at: 2026-03-13T21:04:57+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:testCompile (default-testCompile) on project finance-advisor: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[3,32] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[40,13] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[245,13] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[3,32] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[26,13] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.repository.TransactionRepositoryIntegrationTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[27,13] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.repository.TransactionRepositoryIntegrationTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[4,32] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[40,13] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.controller.TransactionControllerIntegrationTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[22,60] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[23,60] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[24,60] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[25,60] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[30,58] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[31,58] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[32,58] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[37,63] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[38,63] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[39,63] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[40,63] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[45,57] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[46,57] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[47,57] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[52,62] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[53,62] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[54,62] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[55,62] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[60,64] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[61,64] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[62,64] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[63,64] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[68,59] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[69,59] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[70,59] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[71,59] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[76,58] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[77,58] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[78,58] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[79,58] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[84,62] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[85,62] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[86,62] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[91,55] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[92,55] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[93,55] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[94,55] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[99,54] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[100,54] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[105,60] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[106,60] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[107,60] cannot find symbol
+[ERROR]   symbol:   method categorizeByDescription(java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[119,49] cannot find symbol
+[ERROR]   symbol:   method calculateConfidence(java.lang.String,java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[125,49] cannot find symbol
+[ERROR]   symbol:   method calculateConfidence(java.lang.String,java.lang.String)
+[ERROR]   location: variable aiCategorizationService of type com.finance.service.AICategorizationService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[40,19] cannot find symbol
+[ERROR]   symbol:   method setUserId(java.lang.Long)
+[ERROR]   location: variable testBudget of type com.finance.model.entity.Budget
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[46,19] cannot find symbol
+[ERROR]   symbol:   method setAlertThreshold(int)
+[ERROR]   location: variable testBudget of type com.finance.model.entity.Budget
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[47,19] cannot find symbol
+[ERROR]   symbol:   method setActive(boolean)
+[ERROR]   location: variable testBudget of type com.finance.model.entity.Budget
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[69,30] cannot find symbol
+[ERROR]   symbol:   method findByUserId(java.lang.Long)
+[ERROR]   location: variable budgetRepository of type com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[72,44] cannot find symbol
+[ERROR]   symbol:   method getBudgetsByUserId(java.lang.Long)
+[ERROR]   location: variable budgetService of type com.finance.service.BudgetService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[78,43] cannot find symbol
+[ERROR]   symbol:   method findByUserId(java.lang.Long)
+[ERROR]   location: interface com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[85,30] cannot find symbol
+[ERROR]   symbol:   method findByUserIdAndIsActiveTrue(java.lang.Long)
+[ERROR]   location: variable budgetRepository of type com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[93,33] cannot find symbol
+[ERROR]   symbol:   method isActive()
+[ERROR]   location: class com.finance.model.entity.Budget
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[94,43] cannot find symbol
+[ERROR]   symbol:   method findByUserIdAndIsActiveTrue(java.lang.Long)
+[ERROR]   location: interface com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[104,30] cannot find symbol
+[ERROR]   symbol:   method findActiveByUserIdAndCategory(java.lang.Long,java.lang.String,java.time.LocalDate)
+[ERROR]   location: variable budgetRepository of type com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[112,43] cannot find symbol
+[ERROR]   symbol:   method findActiveByUserIdAndCategory(java.lang.Long,java.lang.String,java.time.LocalDate)
+[ERROR]   location: interface com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[123,39] cannot find symbol
+[ERROR]   symbol:   method isBudgetExceeded(long)
+[ERROR]   location: variable budgetService of type com.finance.service.BudgetService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[136,39] cannot find symbol
+[ERROR]   symbol:   method isBudgetExceeded(long)
+[ERROR]   location: variable budgetService of type com.finance.service.BudgetService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[150,39] cannot find symbol
+[ERROR]   symbol:   method isAlertThresholdExceeded(long)
+[ERROR]   location: variable budgetService of type com.finance.service.BudgetService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[164,39] cannot find symbol
+[ERROR]   symbol:   method isAlertThresholdExceeded(long)
+[ERROR]   location: variable budgetService of type com.finance.service.BudgetService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[177,20] cannot find symbol
+[ERROR]   symbol:   method setAlertThreshold(int)
+[ERROR]   location: variable alertBudget of type com.finance.model.entity.Budget
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[180,30] cannot find symbol
+[ERROR]   symbol:   method findByUserIdAndIsActiveTrue(java.lang.Long)
+[ERROR]   location: variable budgetRepository of type com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[188,43] cannot find symbol
+[ERROR]   symbol:   method findByUserIdAndIsActiveTrue(java.lang.Long)
+[ERROR]   location: interface com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[200,30] cannot find symbol
+[ERROR]   symbol:   method findByUserIdAndIsActiveTrue(java.lang.Long)
+[ERROR]   location: variable budgetRepository of type com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[203,44] cannot find symbol
+[ERROR]   symbol:   method getOverBudgetCategories(java.lang.Long)
+[ERROR]   location: variable budgetService of type com.finance.service.BudgetService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[208,43] cannot find symbol
+[ERROR]   symbol:   method findByUserIdAndIsActiveTrue(java.lang.Long)
+[ERROR]   location: interface com.finance.repository.BudgetRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[46,31] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[59,64] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[61,45] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[65,9] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[71,58] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[72,77] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[79,14] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[80,35] cannot find symbol
+[ERROR]   symbol:   method findByUserId(java.lang.Long)
+[ERROR]   location: variable transactionRepository of type com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[83,14] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[83,54] cannot find symbol
+[ERROR]   symbol:   method getTransactionsByUserId(java.lang.Long)
+[ERROR]   location: variable transactionService of type com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[89,48] cannot find symbol
+[ERROR]   symbol:   method findByUserId(java.lang.Long)
+[ERROR]   location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[98,18] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[98,58] cannot find symbol
+[ERROR]   symbol:   method getTransactionById(long)
+[ERROR]   location: variable transactionService of type com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[112,18] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[112,58] cannot find symbol
+[ERROR]   symbol:   method getTransactionById(long)
+[ERROR]   location: variable transactionService of type com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[128,35] cannot find symbol
+[ERROR]   symbol:   method getCategoryWiseSpending(long,java.lang.Object,java.lang.Object)
+[ERROR]   location: variable transactionRepository of type com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[132,93] incompatible types: java.time.LocalDate cannot be converted to java.time.LocalDateTime
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[139,48] cannot find symbol
+[ERROR]   symbol:   method getCategoryWiseSpending(long,java.lang.Object,java.lang.Object)
+[ERROR]   location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[147,35] cannot find symbol
+[ERROR]   symbol:   method getTotalByTypeAndDateRange(java.lang.Long,java.lang.String,java.time.LocalDate,java.time.LocalDate)
+[ERROR]   location: variable transactionRepository of type com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[151,73] incompatible types: java.time.LocalDate cannot be converted to java.time.LocalDateTime
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[156,48] cannot find symbol
+[ERROR]   symbol:   method getTotalByTypeAndDateRange(java.lang.Long,java.lang.String,java.time.LocalDate,java.time.LocalDate)
+[ERROR]   location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[164,35] cannot find symbol
+[ERROR]   symbol:   method getTotalByTypeAndDateRange(java.lang.Long,java.lang.String,java.time.LocalDate,java.time.LocalDate)
+[ERROR]   location: variable transactionRepository of type com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[168,71] incompatible types: java.time.LocalDate cannot be converted to java.time.LocalDateTime
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[173,48] cannot find symbol
+[ERROR]   symbol:   method getTotalByTypeAndDateRange(java.lang.Long,java.lang.String,java.time.LocalDate,java.time.LocalDate)
+[ERROR]   location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[181,35] cannot find symbol
+[ERROR]   symbol:   method getTotalByTypeAndDateRange(java.lang.Long,java.lang.String,java.time.LocalDate,java.time.LocalDate)
+[ERROR]   location: variable transactionRepository of type com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[183,35] cannot find symbol
+[ERROR]   symbol:   method getTotalByTypeAndDateRange(java.lang.Long,java.lang.String,java.time.LocalDate,java.time.LocalDate)
+[ERROR]   location: variable transactionRepository of type com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[187,74] incompatible types: java.time.LocalDate cannot be converted to java.time.LocalDateTime
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

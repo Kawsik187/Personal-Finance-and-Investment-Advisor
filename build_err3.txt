@@ -1,0 +1,524 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/C:/Program%20Files/apache-maven-3.9.11-bin%20(1)/apache-maven-3.9.11/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.finance:finance-advisor >---------------------
+[INFO] Building Personal Finance and Investment Advisor System 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ finance-advisor ---
+[INFO] Deleting C:\Users\kawsi\Music\Proj\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ finance-advisor ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 8 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ finance-advisor ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 82 source files with javac [debug release 17] to target\classes
+[INFO] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Portfolio.java: Some input files use or override a deprecated API.
+[INFO] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Portfolio.java: Recompile with -Xlint:deprecation for details.
+[INFO] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/ReportService.java: Some input files use unchecked or unsafe operations.
+[INFO] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/ReportService.java: Recompile with -Xlint:unchecked for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/AIInsight.java:[17,13] cannot find symbol
+  symbol:   class User
+  location: class com.finance.model.entity.AIInsight
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/AIInsight.java:[87,12] cannot find symbol
+  symbol:   class User
+  location: class com.finance.model.entity.AIInsight
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/AIInsight.java:[91,25] cannot find symbol
+  symbol:   class User
+  location: class com.finance.model.entity.AIInsight
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/UserEntity.java:[89,13] cannot find symbol
+  symbol:   class UserSecurity
+  location: class com.finance.model.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/UserEntity.java:[93,17] cannot find symbol
+  symbol:   class BankAccount
+  location: class com.finance.model.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/BudgetEntity.java:[39,13] cannot find symbol
+  symbol:   class Family
+  location: class com.finance.model.BudgetEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/FinancialGoalEntity.java:[38,13] cannot find symbol
+  symbol:   class Family
+  location: class com.finance.model.FinancialGoalEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/TransactionEntity.java:[43,13] cannot find symbol
+  symbol:   class BankAccount
+  location: class com.finance.model.TransactionEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Subscription.java:[17,13] cannot find symbol
+  symbol:   class User
+  location: class com.finance.model.entity.Subscription
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Subscription.java:[96,12] cannot find symbol
+  symbol:   class User
+  location: class com.finance.model.entity.Subscription
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Subscription.java:[100,25] cannot find symbol
+  symbol:   class User
+  location: class com.finance.model.entity.Subscription
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Budget.java:[18,13] cannot find symbol
+  symbol:   class User
+  location: class com.finance.model.entity.Budget
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Budget.java:[120,12] cannot find symbol
+  symbol:   class User
+  location: class com.finance.model.entity.Budget
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Budget.java:[124,25] cannot find symbol
+  symbol:   class User
+  location: class com.finance.model.entity.Budget
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[3,32] cannot find symbol
+  symbol:   class Transaction
+  location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[14,62] cannot find symbol
+  symbol: class Transaction
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/AIInsightService.java:[5,32] cannot find symbol
+  symbol:   class Transaction
+  location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/AIInsightService.java:[6,32] cannot find symbol
+  symbol:   class User
+  location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[16,10] cannot find symbol
+  symbol:   class Transaction
+  location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[18,10] cannot find symbol
+  symbol:   class Transaction
+  location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[24,10] cannot find symbol
+  symbol:   class Transaction
+  location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[26,10] cannot find symbol
+  symbol:   class Transaction
+  location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[31,10] cannot find symbol
+  symbol:   class Transaction
+  location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[72,10] cannot find symbol
+  symbol:   class Transaction
+  location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[77,10] cannot find symbol
+  symbol:   class Transaction
+  location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[79,10] cannot find symbol
+  symbol:   class Transaction
+  location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/AIInvestmentAdvisorService.java:[4,32] cannot find symbol
+  symbol:   class User
+  location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Investment.java:[18,13] cannot find symbol
+  symbol:   class User
+  location: class com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Portfolio.java:[24,8] duplicate class: com.finance.model.Portfolio
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Investment.java:[22,13] cannot access com.finance.model.entity.Portfolio
+  bad source file: C:\Users\kawsi\Music\Proj\src\main\java\com\finance\model\entity\Portfolio.java
+    file does not contain class com.finance.model.entity.Portfolio
+    Please remove or make sure it appears in the correct subdirectory of the sourcepath.
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Investment.java:[111,12] cannot find symbol
+  symbol:   class User
+  location: class com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Investment.java:[115,25] cannot find symbol
+  symbol:   class User
+  location: class com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[3,32] cannot find symbol
+  symbol:   class Transaction
+  location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[3,32] cannot find symbol
+  symbol:   class Transaction
+  location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[4,32] cannot find symbol
+  symbol:   class User
+  location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[29,71] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[29,27] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[43,32] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[57,32] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[71,32] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[156,32] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[186,26] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[184,27] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[34,42] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[34,12] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[66,17] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[73,17] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[85,17] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[160,17] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[167,44] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[182,62] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[182,12] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/BankAccount.java:[17,13] cannot find symbol
+  symbol:   class User
+  location: class com.finance.model.entity.BankAccount
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/BankAccount.java:[96,12] cannot find symbol
+  symbol:   class User
+  location: class com.finance.model.entity.BankAccount
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/BankAccount.java:[100,25] cannot find symbol
+  symbol:   class User
+  location: class com.finance.model.entity.BankAccount
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Goal.java:[18,13] cannot find symbol
+  symbol:   class User
+  location: class com.finance.model.entity.Goal
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Goal.java:[115,12] cannot find symbol
+  symbol:   class User
+  location: class com.finance.model.entity.Goal
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Goal.java:[119,25] cannot find symbol
+  symbol:   class User
+  location: class com.finance.model.entity.Goal
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/AIInsightService.java:[49,9] cannot find symbol
+  symbol:   class User
+  location: class com.finance.service.AIInsightService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/AIInsightService.java:[49,25] cannot find symbol
+  symbol:   class User
+  location: class com.finance.service.AIInsightService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[31,13] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[45,18] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[46,38] incompatible types: cannot infer type arguments for org.springframework.http.ResponseEntity<>
+    reason: inferred type does not conform to equality constraint(s)
+      inferred: java.lang.Object
+      equality constraints(s): java.util.List<Transaction>
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[48,38] incompatible types: cannot infer type arguments for org.springframework.http.ResponseEntity<>
+    reason: inferred type does not conform to equality constraint(s)
+      inferred: java.lang.Object
+      equality constraints(s): java.util.List<Transaction>
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[59,18] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[60,38] incompatible types: cannot infer type arguments for org.springframework.http.ResponseEntity<>
+    reason: inferred type does not conform to equality constraint(s)
+      inferred: java.lang.Object
+      equality constraints(s): java.util.List<Transaction>
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[62,38] incompatible types: cannot infer type arguments for org.springframework.http.ResponseEntity<>
+    reason: inferred type does not conform to equality constraint(s)
+      inferred: java.lang.Object
+      equality constraints(s): java.util.List<Transaction>
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[76,18] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[77,38] incompatible types: cannot infer type arguments for org.springframework.http.ResponseEntity<>
+    reason: inferred type does not conform to equality constraint(s)
+      inferred: java.lang.Object
+      equality constraints(s): java.util.List<Transaction>
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[79,38] incompatible types: cannot infer type arguments for org.springframework.http.ResponseEntity<>
+    reason: inferred type does not conform to equality constraint(s)
+      inferred: java.lang.Object
+      equality constraints(s): java.util.List<Transaction>
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[158,18] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[159,38] incompatible types: cannot infer type arguments for org.springframework.http.ResponseEntity<>
+    reason: inferred type does not conform to equality constraint(s)
+      inferred: java.lang.Object
+      equality constraints(s): java.util.List<Transaction>
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[161,38] incompatible types: cannot infer type arguments for org.springframework.http.ResponseEntity<>
+    reason: inferred type does not conform to equality constraint(s)
+      inferred: java.lang.Object
+      equality constraints(s): java.util.List<Transaction>
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[188,13] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[49,9] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[169,14] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[183,18] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[185,13] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionService
+[INFO] 78 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.917 s
+[INFO] Finished at: 2026-03-13T00:31:05+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project finance-advisor: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/AIInsight.java:[17,13] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.model.entity.AIInsight
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/AIInsight.java:[87,12] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.model.entity.AIInsight
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/AIInsight.java:[91,25] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.model.entity.AIInsight
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/UserEntity.java:[89,13] cannot find symbol
+[ERROR]   symbol:   class UserSecurity
+[ERROR]   location: class com.finance.model.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/UserEntity.java:[93,17] cannot find symbol
+[ERROR]   symbol:   class BankAccount
+[ERROR]   location: class com.finance.model.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/BudgetEntity.java:[39,13] cannot find symbol
+[ERROR]   symbol:   class Family
+[ERROR]   location: class com.finance.model.BudgetEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/FinancialGoalEntity.java:[38,13] cannot find symbol
+[ERROR]   symbol:   class Family
+[ERROR]   location: class com.finance.model.FinancialGoalEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/TransactionEntity.java:[43,13] cannot find symbol
+[ERROR]   symbol:   class BankAccount
+[ERROR]   location: class com.finance.model.TransactionEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Subscription.java:[17,13] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.model.entity.Subscription
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Subscription.java:[96,12] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.model.entity.Subscription
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Subscription.java:[100,25] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.model.entity.Subscription
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Budget.java:[18,13] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.model.entity.Budget
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Budget.java:[120,12] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.model.entity.Budget
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Budget.java:[124,25] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.model.entity.Budget
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[3,32] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[14,62] cannot find symbol
+[ERROR]   symbol: class Transaction
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/AIInsightService.java:[5,32] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/AIInsightService.java:[6,32] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[16,10] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[18,10] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[24,10] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[26,10] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[31,10] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[72,10] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[77,10] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/repository/TransactionRepository.java:[79,10] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: interface com.finance.repository.TransactionRepository
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/AIInvestmentAdvisorService.java:[4,32] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Investment.java:[18,13] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Portfolio.java:[24,8] duplicate class: com.finance.model.Portfolio
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Investment.java:[22,13] cannot access com.finance.model.entity.Portfolio
+[ERROR]   bad source file: C:\Users\kawsi\Music\Proj\src\main\java\com\finance\model\entity\Portfolio.java
+[ERROR]     file does not contain class com.finance.model.entity.Portfolio
+[ERROR]     Please remove or make sure it appears in the correct subdirectory of the sourcepath.
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Investment.java:[111,12] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Investment.java:[115,25] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[3,32] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[3,32] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[4,32] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[29,71] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[29,27] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[43,32] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[57,32] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[71,32] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[156,32] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[186,26] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[184,27] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[34,42] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[34,12] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[66,17] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[73,17] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[85,17] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[160,17] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[167,44] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[182,62] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[182,12] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/BankAccount.java:[17,13] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.model.entity.BankAccount
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/BankAccount.java:[96,12] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.model.entity.BankAccount
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/BankAccount.java:[100,25] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.model.entity.BankAccount
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Goal.java:[18,13] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.model.entity.Goal
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Goal.java:[115,12] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.model.entity.Goal
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Goal.java:[119,25] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.model.entity.Goal
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/AIInsightService.java:[49,9] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.service.AIInsightService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/AIInsightService.java:[49,25] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.finance.service.AIInsightService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[31,13] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[45,18] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[46,38] incompatible types: cannot infer type arguments for org.springframework.http.ResponseEntity<>
+[ERROR]     reason: inferred type does not conform to equality constraint(s)
+[ERROR]       inferred: java.lang.Object
+[ERROR]       equality constraints(s): java.util.List<Transaction>
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[48,38] incompatible types: cannot infer type arguments for org.springframework.http.ResponseEntity<>
+[ERROR]     reason: inferred type does not conform to equality constraint(s)
+[ERROR]       inferred: java.lang.Object
+[ERROR]       equality constraints(s): java.util.List<Transaction>
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[59,18] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[60,38] incompatible types: cannot infer type arguments for org.springframework.http.ResponseEntity<>
+[ERROR]     reason: inferred type does not conform to equality constraint(s)
+[ERROR]       inferred: java.lang.Object
+[ERROR]       equality constraints(s): java.util.List<Transaction>
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[62,38] incompatible types: cannot infer type arguments for org.springframework.http.ResponseEntity<>
+[ERROR]     reason: inferred type does not conform to equality constraint(s)
+[ERROR]       inferred: java.lang.Object
+[ERROR]       equality constraints(s): java.util.List<Transaction>
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[76,18] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[77,38] incompatible types: cannot infer type arguments for org.springframework.http.ResponseEntity<>
+[ERROR]     reason: inferred type does not conform to equality constraint(s)
+[ERROR]       inferred: java.lang.Object
+[ERROR]       equality constraints(s): java.util.List<Transaction>
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[79,38] incompatible types: cannot infer type arguments for org.springframework.http.ResponseEntity<>
+[ERROR]     reason: inferred type does not conform to equality constraint(s)
+[ERROR]       inferred: java.lang.Object
+[ERROR]       equality constraints(s): java.util.List<Transaction>
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[158,18] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[159,38] incompatible types: cannot infer type arguments for org.springframework.http.ResponseEntity<>
+[ERROR]     reason: inferred type does not conform to equality constraint(s)
+[ERROR]       inferred: java.lang.Object
+[ERROR]       equality constraints(s): java.util.List<Transaction>
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[161,38] incompatible types: cannot infer type arguments for org.springframework.http.ResponseEntity<>
+[ERROR]     reason: inferred type does not conform to equality constraint(s)
+[ERROR]       inferred: java.lang.Object
+[ERROR]       equality constraints(s): java.util.List<Transaction>
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/TransactionController.java:[188,13] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.controller.TransactionController
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[49,9] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[169,14] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[183,18] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionService
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/TransactionService.java:[185,13] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionService
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

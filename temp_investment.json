@@ -1,0 +1,11 @@
+{
+  "userId": 1,
+  "name": "Test Stock",
+  "type": "STOCKS",
+  "investmentPlan": "SIP",
+  "assetClass": "EQUITY",
+  "quantity": 10,
+  "purchasePrice": 100,
+  "currentPrice": 110,
+  "purchaseDate": "2024-03-14"
+}

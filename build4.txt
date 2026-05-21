@@ -1,0 +1,215 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/C:/Program%20Files/apache-maven-3.9.11-bin%20(1)/apache-maven-3.9.11/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.finance:finance-advisor >---------------------
+[INFO] Building Personal Finance and Investment Advisor System 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ finance-advisor ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 8 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ finance-advisor ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 84 source files with javac [debug release 17] to target\classes
+[INFO] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Budget.java: Some input files use or override a deprecated API.
+[INFO] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/Budget.java: Recompile with -Xlint:deprecation for details.
+[INFO] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/ReportService.java: Some input files use unchecked or unsafe operations.
+[INFO] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/ReportService.java: Recompile with -Xlint:unchecked for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/AIInvestmentAdvisorService.java:[218,27] cannot find symbol
+  symbol:   method getProfitLossPercentage()
+  location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/AIInvestmentAdvisorService.java:[219,57] cannot find symbol
+  symbol:   method getProfitLossPercentage()
+  location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/AIInvestmentAdvisorService.java:[235,31] cannot find symbol
+  symbol:   method getAssetName()
+  location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/AIInvestmentAdvisorService.java:[236,31] cannot find symbol
+  symbol:   method getInvestmentType()
+  location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[39,23] cannot find symbol
+  symbol:   method setUser(com.finance.model.entity.UserEntity)
+  location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[40,23] cannot find symbol
+  symbol:   method setAssetName(java.lang.String)
+  location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[41,23] cannot find symbol
+  symbol:   method setInvestmentType(java.lang.String)
+  location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[42,23] cannot find symbol
+  symbol:   method setQuantity(java.math.BigDecimal)
+  location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[43,23] cannot find symbol
+  symbol:   method setPurchasePrice(java.math.BigDecimal)
+  location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[44,23] cannot find symbol
+  symbol:   method setCurrentPrice(java.math.BigDecimal)
+  location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[45,51] cannot find symbol
+  symbol:   method getPurchasePrice()
+  location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[45,90] cannot find symbol
+  symbol:   method getQuantity()
+  location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[46,23] cannot find symbol
+  symbol:   method setAssetClass(java.lang.String)
+  location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[47,23] cannot find symbol
+  symbol:   method setCurrency(java.lang.String)
+  location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[54,27] cannot find symbol
+  symbol:   method setPurchaseDate(java.time.LocalDate)
+  location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[56,27] cannot find symbol
+  symbol:   method setPurchaseDate(java.time.LocalDate)
+  location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[35,53] cannot find symbol
+  symbol:   method getPasswordHash()
+  location: class com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[40,37] cannot find symbol
+  symbol:   method getFirstName()
+  location: variable user of type com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[40,65] cannot find symbol
+  symbol:   method getLastName()
+  location: variable user of type com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[41,38] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[70,44] cannot find symbol
+  symbol:   method builder()
+  location: class com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[112,34] cannot find symbol
+  symbol:   method builder()
+  location: class com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[129,33] cannot find symbol
+  symbol:   method getFirstName()
+  location: variable user of type com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[129,61] cannot find symbol
+  symbol:   method getLastName()
+  location: variable user of type com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[130,34] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[148,34] cannot find symbol
+  symbol:   method builder()
+  location: class com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[165,33] cannot find symbol
+  symbol:   method getFirstName()
+  location: variable user of type com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[165,61] cannot find symbol
+  symbol:   method getLastName()
+  location: variable user of type com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[166,34] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.finance.model.entity.UserEntity
+[INFO] 29 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  29.882 s
+[INFO] Finished at: 2026-03-14T12:36:46+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project finance-advisor: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/AIInvestmentAdvisorService.java:[218,27] cannot find symbol
+[ERROR]   symbol:   method getProfitLossPercentage()
+[ERROR]   location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/AIInvestmentAdvisorService.java:[219,57] cannot find symbol
+[ERROR]   symbol:   method getProfitLossPercentage()
+[ERROR]   location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/AIInvestmentAdvisorService.java:[235,31] cannot find symbol
+[ERROR]   symbol:   method getAssetName()
+[ERROR]   location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/AIInvestmentAdvisorService.java:[236,31] cannot find symbol
+[ERROR]   symbol:   method getInvestmentType()
+[ERROR]   location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[39,23] cannot find symbol
+[ERROR]   symbol:   method setUser(com.finance.model.entity.UserEntity)
+[ERROR]   location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[40,23] cannot find symbol
+[ERROR]   symbol:   method setAssetName(java.lang.String)
+[ERROR]   location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[41,23] cannot find symbol
+[ERROR]   symbol:   method setInvestmentType(java.lang.String)
+[ERROR]   location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[42,23] cannot find symbol
+[ERROR]   symbol:   method setQuantity(java.math.BigDecimal)
+[ERROR]   location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[43,23] cannot find symbol
+[ERROR]   symbol:   method setPurchasePrice(java.math.BigDecimal)
+[ERROR]   location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[44,23] cannot find symbol
+[ERROR]   symbol:   method setCurrentPrice(java.math.BigDecimal)
+[ERROR]   location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[45,51] cannot find symbol
+[ERROR]   symbol:   method getPurchasePrice()
+[ERROR]   location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[45,90] cannot find symbol
+[ERROR]   symbol:   method getQuantity()
+[ERROR]   location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[46,23] cannot find symbol
+[ERROR]   symbol:   method setAssetClass(java.lang.String)
+[ERROR]   location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[47,23] cannot find symbol
+[ERROR]   symbol:   method setCurrency(java.lang.String)
+[ERROR]   location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[54,27] cannot find symbol
+[ERROR]   symbol:   method setPurchaseDate(java.time.LocalDate)
+[ERROR]   location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/InvestmentController.java:[56,27] cannot find symbol
+[ERROR]   symbol:   method setPurchaseDate(java.time.LocalDate)
+[ERROR]   location: variable investment of type com.finance.model.entity.Investment
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[35,53] cannot find symbol
+[ERROR]   symbol:   method getPasswordHash()
+[ERROR]   location: class com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[40,37] cannot find symbol
+[ERROR]   symbol:   method getFirstName()
+[ERROR]   location: variable user of type com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[40,65] cannot find symbol
+[ERROR]   symbol:   method getLastName()
+[ERROR]   location: variable user of type com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[41,38] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[70,44] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[112,34] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[129,33] cannot find symbol
+[ERROR]   symbol:   method getFirstName()
+[ERROR]   location: variable user of type com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[129,61] cannot find symbol
+[ERROR]   symbol:   method getLastName()
+[ERROR]   location: variable user of type com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[130,34] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[148,34] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[165,33] cannot find symbol
+[ERROR]   symbol:   method getFirstName()
+[ERROR]   location: variable user of type com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[165,61] cannot find symbol
+[ERROR]   symbol:   method getLastName()
+[ERROR]   location: variable user of type com.finance.model.entity.UserEntity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/controller/AuthController.java:[166,34] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.finance.model.entity.UserEntity
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

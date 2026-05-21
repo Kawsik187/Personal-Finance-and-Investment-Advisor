@@ -1,0 +1,46 @@
+# ConfigMap for application configuration
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config
+  namespace: fintech-platform
+data:
+  # Application Configuration
+  SERVER_PORT: "8080"
+  SPRING_PROFILES_ACTIVE: "prod"
+  
+  # Database Configuration
+  SPRING_DATASOURCE_URL: "jdbc:postgresql://postgres-service:5432/finance_db"
+  SPRING_JPA_HIBERNATE_DDL_AUTO: "validate"
+  SPRING_JPA_SHOW_SQL: "false"
+  
+  # Redis Configuration
+  SPRING_REDIS_HOST: "redis-service"
+  SPRING_REDIS_PORT: "6379"
+  
+  # JWT Configuration
+  JWT_EXPIRATION: "86400000"
+  
+  # Logging
+  LOGGING_LEVEL_ROOT: "INFO"
+  LOGGING_LEVEL_COM_FINANCE: "DEBUG"
+
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: frontend-config
+  namespace: fintech-platform
+data:
+  REACT_APP_API_URL: "http://backend-service:8080/api"
+  REACT_APP_ENV: "production"
+
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: postgres-config
+  namespace: fintech-platform
+data:
+  POSTGRES_DB: "finance_db"
+  POSTGRES_USER: "financeuser"

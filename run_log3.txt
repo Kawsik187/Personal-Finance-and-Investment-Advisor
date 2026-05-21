@@ -1,0 +1,474 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.finance:finance-advisor >---------------------
+[INFO] Building Personal Finance and Investment Advisor System 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.2:run (default-cli) > test-compile @ finance-advisor >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ finance-advisor ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 8 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ finance-advisor ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ finance-advisor ---
+[INFO] skip non existing resourceDirectory C:\Users\kawsi\Music\Proj\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ finance-advisor ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.2.2:run (default-cli) < test-compile @ finance-advisor <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.2:run (default-cli) @ finance-advisor ---
+[INFO] Attaching agents: []
+Starting FinanceAdvisor Web Server...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.2)
+
+2026-03-13 21:22:38 - Starting FinanceApplication using Java 24.0.1 with PID 27204 (C:\Users\kawsi\Music\Proj\target\classes started by kawsi in C:\Users\kawsi\Music\Proj)
+2026-03-13 21:22:38 - Running with Spring Boot v3.2.2, Spring v6.1.3
+2026-03-13 21:22:38 - No active profile set, falling back to 1 default profile: "default"
+2026-03-13 21:22:39 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-13 21:22:39 - Finished Spring Data repository scanning in 162 ms. Found 7 JPA repository interfaces.
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.apache.tomcat.jni.Library in an unnamed module (file:/C:/Users/kawsi/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.18/tomcat-embed-core-10.1.18.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+2026-03-13 21:22:40 - Tomcat initialized with port 8084 (http)
+2026-03-13 21:22:40 - Starting service [Tomcat]
+2026-03-13 21:22:40 - Starting Servlet engine: [Apache Tomcat/10.1.18]
+2026-03-13 21:22:40 - Initializing Spring embedded WebApplicationContext
+2026-03-13 21:22:40 - Root WebApplicationContext: initialization completed in 2510 ms
+2026-03-13 21:22:41 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-13 21:22:41 - HHH000412: Hibernate ORM core version 6.4.1.Final
+2026-03-13 21:22:41 - HHH000026: Second-level cache disabled
+2026-03-13 21:22:41 - HikariPool-1 - Starting...
+2026-03-13 21:22:41 - HikariPool-1 - Added connection org.sqlite.jdbc4.JDBC4Connection@563ccd31
+2026-03-13 21:22:41 - HikariPool-1 - Start completed.
+2026-03-13 21:22:42 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-13 21:22:44 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-13 21:22:44 - 
+    create table ai_insights (
+        id integer,
+        action_taken boolean,
+        action_taken_at timestamp,
+        actionable boolean,
+        category varchar(255),
+        confidence_score numeric(5,2),
+        created_at timestamp not null,
+        description TEXT not null,
+        dismissed_at timestamp,
+        expires_at timestamp,
+        impact_amount numeric(18,2),
+        insight_type varchar(50) not null,
+        is_dismissed boolean,
+        priority varchar(20),
+        recommendation_data TEXT,
+        title varchar(255) not null,
+        user_id bigint not null,
+        primary key (id)
+    )
+2026-03-13 21:22:44 - 
+    create table bank_accounts (
+        id integer,
+        account_name varchar(255) not null,
+        account_number varchar(255),
+        account_type varchar(50) not null,
+        api_connection_id varchar(255),
+        auto_sync_enabled boolean,
+        available_balance numeric(18,2),
+        bank_name varchar(255) not null,
+        created_at timestamp not null,
+        credit_limit numeric(18,2),
+        currency varchar(10),
+        current_balance numeric(18,2),
+        ifsc_code varchar(255),
+        is_active boolean,
+        is_primary boolean,
+        last_synced_at timestamp,
+        updated_at timestamp,
+        user_id bigint not null,
+        primary key (id)
+    )
+2026-03-13 21:22:44 - 
+    create table budget_categories (
+        budget_category_id integer,
+        alert_enabled boolean,
+        alert_threshold numeric(5,2),
+        allocated_amount numeric(15,2) not null,
+        category varchar(100) not null,
+        created_at timestamp,
+        percentage_of_total numeric(5,2),
+        spent_amount numeric(15,2),
+        updated_at timestamp,
+        budget_id bigint not null,
+        primary key (budget_category_id)
+    )
+2026-03-13 21:22:44 - 
+    create table budgets (
+        id bigint not null,
+        ai_suggested boolean,
+        alert_enabled boolean,
+        alert_threshold_percentage numeric(5,2),
+        amount numeric(18,2) not null,
+        budget_name varchar(255) not null,
+        budget_period varchar(20) not null,
+        category varchar(255) not null,
+        created_at timestamp not null,
+        end_date date not null,
+        is_active boolean,
+        notes TEXT,
+        remaining_amount numeric(18,2),
+        rollover_enabled boolean,
+        spent_amount numeric(18,2),
+        start_date date not null,
+        updated_at timestamp,
+        budget_id integer,
+        budget_type varchar(20),
+        rollover_amount numeric(15,2),
+        total_amount numeric(15,2),
+        user_id bigint not null,
+        primary key (budget_id)
+    )
+2026-03-13 21:22:44 - 
+    create table financial_goals (
+        goal_id bigint not null,
+        created_at timestamp,
+        current_amount numeric(18,2),
+        goal_name varchar(255) not null,
+        goal_type varchar(50),
+        monthly_contribution numeric(15,2),
+        notes TEXT,
+        priority integer,
+        probability_of_success numeric(5,2),
+        progress_percentage numeric(5,2),
+        recommended_allocation jsonb,
+        risk_tolerance varchar(20),
+        status varchar(20),
+        target_amount numeric(18,2) not null,
+        target_date date not null,
+        updated_at timestamp,
+        id integer,
+        achieved_date date,
+        ai_recommended_strategy TEXT,
+        is_achieved boolean,
+        is_active boolean,
+        required_monthly_savings numeric(18,2),
+        linked_portfolio_id bigint,
+        user_id bigint not null,
+        primary key (id)
+    )
+2026-03-13 21:22:44 - 
+    create table holdings (
+        holding_id integer,
+        asset_isin varchar(50),
+        asset_name varchar(255) not null,
+        asset_symbol varchar(50),
+        asset_type varchar(50),
+        average_buy_price numeric(15,2),
+        broker_name varchar(100),
+        buy_date date,
+        created_at timestamp,
+        current_price numeric(15,2),
+        current_value numeric(18,2),
+        demat_account varchar(100),
+        folio_number varchar(100),
+        interest_rate numeric(8,4),
+        invested_amount numeric(18,2),
+        is_active boolean,
+        maturity_date date,
+        quantity numeric(18,8),
+        realized_gain_loss numeric(18,2),
+        return_percentage numeric(8,4),
+        unrealized_gain_loss numeric(18,2),
+        updated_at timestamp,
+        portfolio_id bigint not null,
+        user_id bigint not null,
+        primary key (holding_id)
+    )
+2026-03-13 21:22:44 - 
+    create table investments (
+        id integer,
+        asset_name varchar(255) not null,
+        created_at timestamp not null,
+        current_price numeric(18,2),
+        current_value numeric(18,2),
+        interest_rate numeric(10,4),
+        investment_type varchar(50) not null,
+        is_active boolean,
+        maturity_date date,
+        notes TEXT,
+        profit_loss numeric(18,2),
+        profit_loss_percentage numeric(10,2),
+        purchase_date date,
+        purchase_price numeric(18,2),
+        quantity numeric(18,8),
+        risk_score numeric(5,2),
+        symbol varchar(255),
+        total_invested numeric(18,2),
+        updated_at timestamp,
+        portfolio_id bigint,
+        user_id bigint not null,
+        primary key (id)
+    )
+2026-03-13 21:22:44 - 
+    create table portfolios (
+        portfolio_id integer,
+        created_at timestamp,
+        current_value numeric(18,2),
+        invested_amount numeric(18,2),
+        is_active boolean,
+        portfolio_name varchar(255) not null,
+        portfolio_type varchar(50),
+        returns_amount numeric(18,2),
+        risk_level varchar(20),
+        target_amount numeric(18,2),
+        target_date date,
+        updated_at timestamp,
+        xirr numeric(8,4),
+        user_id bigint not null,
+        primary key (portfolio_id)
+    )
+2026-03-13 21:22:44 - 
+    create table subscriptions (
+        id integer,
+        ai_recommendation TEXT,
+        amount numeric(18,2) not null,
+        auto_renewal_enabled boolean,
+        billing_cycle varchar(20) not null,
+        cancelled_date timestamp,
+        category varchar(255),
+        created_at timestamp not null,
+        is_active boolean,
+        next_billing_date timestamp,
+        notes TEXT,
+        payment_method varchar(255),
+        service_name varchar(255) not null,
+        started_date timestamp,
+        total_spent numeric(18,2),
+        updated_at timestamp,
+        usage_frequency varchar(255),
+        user_id bigint not null,
+        primary key (id)
+    )
+2026-03-13 21:22:44 - 
+    create table transactions (
+        transaction_id integer,
+        ai_categorized boolean,
+        amount numeric(15,2) not null,
+        categorization_confidence numeric(5,2),
+        category varchar(100),
+        created_at timestamp,
+        currency varchar(10),
+        description TEXT,
+        fraud_score numeric(5,2),
+        is_active boolean,
+        is_excluded_from_budget boolean,
+        is_recurring boolean,
+        is_reviewed boolean,
+        is_split boolean,
+        location_lat numeric(10,8),
+        location_lng numeric(11,8),
+        location_name varchar(255),
+        merchant_name varchar(255),
+        notes TEXT,
+        payment_method varchar(50),
+        payment_reference varchar(255),
+        posted_date timestamp,
+        receipt_urls text[],
+        recurring_pattern_id bigint,
+        subcategory varchar(100),
+        tags text[],
+        transaction_date timestamp not null,
+        transaction_type varchar(20) not null check (transaction_type in ('INCOME','EXPENSE','TRANSFER')),
+        updated_at timestamp,
+        account_id bigint,
+        parent_transaction_id bigint,
+        user_id bigint not null,
+        primary key (transaction_id)
+    )
+2026-03-13 21:22:44 - 
+    create table user_profiles (
+        profile_id integer,
+        annual_income numeric(15,2),
+        created_at timestamp,
+        dependents integer,
+        education_level varchar(50),
+        employer varchar(200),
+        financial_goals text[],
+        marital_status varchar(20),
+        occupation varchar(100),
+        risk_tolerance_score integer,
+        updated_at timestamp,
+        user_id bigint not null unique,
+        primary key (profile_id)
+    )
+2026-03-13 21:22:44 - 
+    create table users (
+        user_id integer,
+        country_code varchar(10),
+        created_at timestamp,
+        currency varchar(10),
+        date_of_birth date,
+        email varchar(255) not null unique,
+        email_verified_at timestamp,
+        first_name varchar(100),
+        is_active boolean,
+        is_verified boolean,
+        last_login_at timestamp,
+        last_name varchar(100),
+        mobile varchar(20),
+        mobile_verified_at timestamp,
+        password_hash varchar(255) not null,
+        profile_picture_url varchar(500),
+        timezone varchar(50),
+        updated_at timestamp,
+        primary key (user_id)
+    )
+2026-03-13 21:22:44 - 
+    create index idx_holdings_user_asset 
+       on holdings (user_id, asset_type)
+2026-03-13 21:22:44 - 
+    create index idx_holdings_symbol 
+       on holdings (asset_symbol)
+2026-03-13 21:22:44 - 
+    create index idx_transactions_user_date 
+       on transactions (user_id, transaction_date)
+2026-03-13 21:22:44 - 
+    create index idx_transactions_category 
+       on transactions (category)
+2026-03-13 21:22:44 - 
+    create index idx_transactions_merchant 
+       on transactions (merchant_name)
+2026-03-13 21:22:44 - 
+    alter table user_profiles 
+       drop constraint UK_e5h89rk3ijvdmaiig4srogdc6
+2026-03-13 21:22:44 - 
+    alter table users 
+       drop constraint UK_6dotkott2kjsp8vw4d0m25fb7
+2026-03-13 21:22:44 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-13 21:22:45 - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-13 21:22:46 - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'AIInvestmentAdvisorService' defined in file [C:\Users\kawsi\Music\Proj\target\classes\com\finance\service\AIInvestmentAdvisorService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'investmentRepository' defined in com.finance.repository.InvestmentRepository defined in @EnableJpaRepositories declared on JpaRepositoriesRegistrar.EnableJpaRepositoriesConfiguration: Could not create query for public abstract java.util.List com.finance.repository.InvestmentRepository.findByPortfolio_IdAndIsActive(java.lang.Long,java.lang.Boolean); Reason: Failed to create query for method public abstract java.util.List com.finance.repository.InvestmentRepository.findByPortfolio_IdAndIsActive(java.lang.Long,java.lang.Boolean); No property 'id' found for type 'Portfolio'; Traversed path: Investment.portfolio
+2026-03-13 21:22:46 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-13 21:22:46 - HikariPool-1 - Shutdown initiated...
+2026-03-13 21:22:46 - HikariPool-1 - Shutdown completed.
+2026-03-13 21:22:46 - Stopping service [Tomcat]
+2026-03-13 21:22:46 - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-03-13 21:22:46 - Application run failed
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'AIInvestmentAdvisorService' defined in file [C:\Users\kawsi\Music\Proj\target\classes\com\finance\service\AIInvestmentAdvisorService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'investmentRepository' defined in com.finance.repository.InvestmentRepository defined in @EnableJpaRepositories declared on JpaRepositoriesRegistrar.EnableJpaRepositoriesConfiguration: Could not create query for public abstract java.util.List com.finance.repository.InvestmentRepository.findByPortfolio_IdAndIsActive(java.lang.Long,java.lang.Boolean); Reason: Failed to create query for method public abstract java.util.List com.finance.repository.InvestmentRepository.findByPortfolio_IdAndIsActive(java.lang.Long,java.lang.Boolean); No property 'id' found for type 'Portfolio'; Traversed path: Investment.portfolio
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:798)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:237)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1354)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1191)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:561)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:521)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:325)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:323)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:199)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:975)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:959)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:624)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:334)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343)
+	at com.finance.FinanceApplication.main(FinanceApplication.java:14)
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'investmentRepository' defined in com.finance.repository.InvestmentRepository defined in @EnableJpaRepositories declared on JpaRepositoriesRegistrar.EnableJpaRepositoriesConfiguration: Could not create query for public abstract java.util.List com.finance.repository.InvestmentRepository.findByPortfolio_IdAndIsActive(java.lang.Long,java.lang.Boolean); Reason: Failed to create query for method public abstract java.util.List com.finance.repository.InvestmentRepository.findByPortfolio_IdAndIsActive(java.lang.Long,java.lang.Boolean); No property 'id' found for type 'Portfolio'; Traversed path: Investment.portfolio
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1773)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:599)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:521)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:325)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:323)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:199)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1443)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1353)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:907)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:785)
+	... 19 common frames omitted
+Caused by: org.springframework.data.repository.query.QueryCreationException: Could not create query for public abstract java.util.List com.finance.repository.InvestmentRepository.findByPortfolio_IdAndIsActive(java.lang.Long,java.lang.Boolean); Reason: Failed to create query for method public abstract java.util.List com.finance.repository.InvestmentRepository.findByPortfolio_IdAndIsActive(java.lang.Long,java.lang.Boolean); No property 'id' found for type 'Portfolio'; Traversed path: Investment.portfolio
+	at org.springframework.data.repository.query.QueryCreationException.create(QueryCreationException.java:101)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.lookupQuery(QueryExecutorMethodInterceptor.java:115)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.mapMethodsToQuery(QueryExecutorMethodInterceptor.java:99)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.lambda$new$0(QueryExecutorMethodInterceptor.java:88)
+	at java.base/java.util.Optional.map(Optional.java:260)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.<init>(QueryExecutorMethodInterceptor.java:88)
+	at org.springframework.data.repository.core.support.RepositoryFactorySupport.getRepository(RepositoryFactorySupport.java:357)
+	at org.springframework.data.repository.core.support.RepositoryFactoryBeanSupport.lambda$afterPropertiesSet$5(RepositoryFactoryBeanSupport.java:279)
+	at org.springframework.data.util.Lazy.getNullable(Lazy.java:135)
+	at org.springframework.data.util.Lazy.get(Lazy.java:113)
+	at org.springframework.data.repository.core.support.RepositoryFactoryBeanSupport.afterPropertiesSet(RepositoryFactoryBeanSupport.java:285)
+	at org.springframework.data.jpa.repository.support.JpaRepositoryFactoryBean.afterPropertiesSet(JpaRepositoryFactoryBean.java:132)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1820)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1769)
+	... 30 common frames omitted
+Caused by: java.lang.IllegalArgumentException: Failed to create query for method public abstract java.util.List com.finance.repository.InvestmentRepository.findByPortfolio_IdAndIsActive(java.lang.Long,java.lang.Boolean); No property 'id' found for type 'Portfolio'; Traversed path: Investment.portfolio
+	at org.springframework.data.jpa.repository.query.PartTreeJpaQuery.<init>(PartTreeJpaQuery.java:106)
+	at org.springframework.data.jpa.repository.query.JpaQueryLookupStrategy$CreateQueryLookupStrategy.resolveQuery(JpaQueryLookupStrategy.java:124)
+	at org.springframework.data.jpa.repository.query.JpaQueryLookupStrategy$CreateIfNotFoundQueryLookupStrategy.resolveQuery(JpaQueryLookupStrategy.java:258)
+	at org.springframework.data.jpa.repository.query.JpaQueryLookupStrategy$AbstractQueryLookupStrategy.resolveQuery(JpaQueryLookupStrategy.java:95)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.lookupQuery(QueryExecutorMethodInterceptor.java:111)
+	... 42 common frames omitted
+Caused by: org.springframework.data.mapping.PropertyReferenceException: No property 'id' found for type 'Portfolio'; Traversed path: Investment.portfolio
+	at org.springframework.data.mapping.PropertyPath.<init>(PropertyPath.java:90)
+	at org.springframework.data.mapping.PropertyPath.create(PropertyPath.java:443)
+	at org.springframework.data.mapping.PropertyPath.create(PropertyPath.java:419)
+	at org.springframework.data.mapping.PropertyPath.create(PropertyPath.java:403)
+	at org.springframework.data.mapping.PropertyPath.lambda$from$0(PropertyPath.java:375)
+	at java.base/java.util.concurrent.ConcurrentMap.computeIfAbsent(ConcurrentMap.java:330)
+	at org.springframework.data.mapping.PropertyPath.from(PropertyPath.java:354)
+	at org.springframework.data.mapping.PropertyPath.from(PropertyPath.java:332)
+	at org.springframework.data.repository.query.parser.Part.<init>(Part.java:81)
+	at org.springframework.data.repository.query.parser.PartTree$OrPart.lambda$new$0(PartTree.java:259)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+	at org.springframework.data.repository.query.parser.PartTree$OrPart.<init>(PartTree.java:260)
+	at org.springframework.data.repository.query.parser.PartTree$Predicate.lambda$new$0(PartTree.java:389)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+	at org.springframework.data.repository.query.parser.PartTree$Predicate.<init>(PartTree.java:390)
+	at org.springframework.data.repository.query.parser.PartTree.<init>(PartTree.java:103)
+	at org.springframework.data.jpa.repository.query.PartTreeJpaQuery.<init>(PartTreeJpaQuery.java:100)
+	... 46 common frames omitted
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  13.097 s
+[INFO] Finished at: 2026-03-13T21:22:46+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.2:run (default-cli) on project finance-advisor: Process terminated with exit code: 1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

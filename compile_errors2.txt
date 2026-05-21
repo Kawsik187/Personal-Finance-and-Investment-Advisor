@@ -1,0 +1,392 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.finance:finance-advisor >---------------------
+[INFO] Building Personal Finance and Investment Advisor System 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ finance-advisor ---
+[INFO] Deleting C:\Users\kawsi\Music\Proj\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ finance-advisor ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 8 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ finance-advisor ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 82 source files with javac [debug release 17] to target\classes
+[INFO] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/FinancialGoalEntity.java: Some input files use or override a deprecated API.
+[INFO] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/model/entity/FinancialGoalEntity.java: Recompile with -Xlint:deprecation for details.
+[INFO] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/ReportService.java: Some input files use unchecked or unsafe operations.
+[INFO] /C:/Users/kawsi/Music/Proj/src/main/java/com/finance/service/ReportService.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ finance-advisor ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ finance-advisor ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 7 source files with javac [debug release 17] to target\test-classes
+[INFO] Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[3,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[4,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[5,39] package org.junit.jupiter.api.extension does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[6,19] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[7,33] package org.mockito.junit.jupiter does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[11,36] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[13,2] cannot find symbol
+  symbol: class ExtendWith
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[5,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[6,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[7,39] package org.junit.jupiter.api.extension does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[8,19] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[9,19] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[10,33] package org.mockito.junit.jupiter does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[18,36] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[19,26] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[19,1] static import only from classes and interfaces
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[20,26] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[20,1] static import only from classes and interfaces
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[21,26] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[23,2] cannot find symbol
+  symbol: class ExtendWith
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[3,32] cannot find symbol
+  symbol:   class Transaction
+  location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[5,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[6,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[7,39] package org.junit.jupiter.api.extension does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[8,19] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[9,19] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[10,33] package org.mockito.junit.jupiter does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[20,36] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[21,26] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[21,1] static import only from classes and interfaces
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[22,26] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[22,1] static import only from classes and interfaces
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[23,26] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[25,2] cannot find symbol
+  symbol: class ExtendWith
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[40,13] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[245,13] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[3,32] cannot find symbol
+  symbol:   class Transaction
+  location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[4,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[5,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[7,59] package org.springframework.boot.test.autoconfigure.orm.jpa does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[8,59] package org.springframework.boot.test.autoconfigure.orm.jpa does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[15,36] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[17,2] cannot find symbol
+  symbol: class DataJpaTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[21,13] cannot find symbol
+  symbol:   class TestEntityManager
+  location: class com.finance.repository.TransactionRepositoryIntegrationTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[26,13] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.repository.TransactionRepositoryIntegrationTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[27,13] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.repository.TransactionRepositoryIntegrationTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/FinanceApplicationIntegrationTest.java:[3,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/FinanceApplicationIntegrationTest.java:[5,45] package org.springframework.boot.test.context does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/FinanceApplicationIntegrationTest.java:[8,36] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/FinanceApplicationIntegrationTest.java:[8,1] static import only from classes and interfaces
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/FinanceApplicationIntegrationTest.java:[10,2] cannot find symbol
+  symbol: class SpringBootTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AIInvestmentAdvisorServiceTest.java:[6,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AIInvestmentAdvisorServiceTest.java:[7,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AIInvestmentAdvisorServiceTest.java:[8,39] package org.junit.jupiter.api.extension does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AIInvestmentAdvisorServiceTest.java:[9,19] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AIInvestmentAdvisorServiceTest.java:[10,33] package org.mockito.junit.jupiter does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AIInvestmentAdvisorServiceTest.java:[16,36] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AIInvestmentAdvisorServiceTest.java:[18,2] cannot find symbol
+  symbol: class ExtendWith
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[4,32] cannot find symbol
+  symbol:   class Transaction
+  location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[6,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[7,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[9,63] package org.springframework.boot.test.autoconfigure.web.servlet does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[10,45] package org.springframework.boot.test.context does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[11,50] package org.springframework.boot.test.mock.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[13,44] package org.springframework.test.web.servlet does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[21,26] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[21,1] static import only from classes and interfaces
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[22,26] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[22,1] static import only from classes and interfaces
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[23,26] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[23,1] static import only from classes and interfaces
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[24,59] package org.springframework.test.web.servlet.request does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[25,58] package org.springframework.test.web.servlet.result does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[27,2] cannot find symbol
+  symbol: class SpringBootTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[28,2] cannot find symbol
+  symbol: class AutoConfigureMockMvc
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[32,13] cannot find symbol
+  symbol:   class MockMvc
+  location: class com.finance.controller.TransactionControllerIntegrationTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[40,13] cannot find symbol
+  symbol:   class Transaction
+  location: class com.finance.controller.TransactionControllerIntegrationTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[13,13] cannot find symbol
+  symbol: class MockitoExtension
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[16,6] cannot find symbol
+  symbol:   class InjectMocks
+  location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[19,6] cannot find symbol
+  symbol:   class Test
+  location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[28,6] cannot find symbol
+  symbol:   class Test
+  location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[35,6] cannot find symbol
+  symbol:   class Test
+  location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[43,6] cannot find symbol
+  symbol:   class Test
+  location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[50,6] cannot find symbol
+  symbol:   class Test
+  location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[58,6] cannot find symbol
+  symbol:   class Test
+  location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[66,6] cannot find symbol
+  symbol:   class Test
+  location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[74,6] cannot find symbol
+  symbol:   class Test
+  location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[82,6] cannot find symbol
+  symbol:   class Test
+  location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[89,6] cannot find symbol
+  symbol:   class Test
+  location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[97,6] cannot find symbol
+  symbol:   class Test
+  location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[103,6] cannot find symbol
+  symbol:   class Test
+  location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[110,6] cannot find symbol
+  symbol:   class Test
+  location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[117,6] cannot find symbol
+  symbol:   class Test
+  location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[123,6] cannot find symbol
+  symbol:   class Test
+  location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[23,13] cannot find symbol
+  symbol: class MockitoExtension
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[26,6] cannot find symbol
+  symbol:   class Mock
+  location: class com.finance.service.BudgetServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[29,6] cannot find symbol
+  symbol:   class InjectMocks
+  location: class com.finance.service.BudgetServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[35,6] cannot find symbol
+  symbol:   class BeforeEach
+  location: class com.finance.service.BudgetServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[50,6] cannot find symbol
+  symbol:   class Test
+  location: class com.finance.service.BudgetServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[65,6] cannot find symbol
+  symbol:   class Test
+  location: class com.finance.service.BudgetServiceTest
+[INFO] 100 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.291 s
+[INFO] Finished at: 2026-03-13T20:55:15+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:testCompile (default-testCompile) on project finance-advisor: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[3,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[4,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[5,39] package org.junit.jupiter.api.extension does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[6,19] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[7,33] package org.mockito.junit.jupiter does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[11,36] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[13,2] cannot find symbol
+[ERROR]   symbol: class ExtendWith
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[5,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[6,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[7,39] package org.junit.jupiter.api.extension does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[8,19] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[9,19] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[10,33] package org.mockito.junit.jupiter does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[18,36] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[19,26] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[19,1] static import only from classes and interfaces
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[20,26] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[20,1] static import only from classes and interfaces
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[21,26] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[23,2] cannot find symbol
+[ERROR]   symbol: class ExtendWith
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[3,32] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[5,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[6,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[7,39] package org.junit.jupiter.api.extension does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[8,19] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[9,19] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[10,33] package org.mockito.junit.jupiter does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[20,36] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[21,26] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[21,1] static import only from classes and interfaces
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[22,26] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[22,1] static import only from classes and interfaces
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[23,26] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[25,2] cannot find symbol
+[ERROR]   symbol: class ExtendWith
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[40,13] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/TransactionServiceTest.java:[245,13] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.service.TransactionServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[3,32] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[4,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[5,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[7,59] package org.springframework.boot.test.autoconfigure.orm.jpa does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[8,59] package org.springframework.boot.test.autoconfigure.orm.jpa does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[15,36] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[17,2] cannot find symbol
+[ERROR]   symbol: class DataJpaTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[21,13] cannot find symbol
+[ERROR]   symbol:   class TestEntityManager
+[ERROR]   location: class com.finance.repository.TransactionRepositoryIntegrationTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[26,13] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.repository.TransactionRepositoryIntegrationTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/repository/TransactionRepositoryIntegrationTest.java:[27,13] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.repository.TransactionRepositoryIntegrationTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/FinanceApplicationIntegrationTest.java:[3,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/FinanceApplicationIntegrationTest.java:[5,45] package org.springframework.boot.test.context does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/FinanceApplicationIntegrationTest.java:[8,36] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/FinanceApplicationIntegrationTest.java:[8,1] static import only from classes and interfaces
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/FinanceApplicationIntegrationTest.java:[10,2] cannot find symbol
+[ERROR]   symbol: class SpringBootTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AIInvestmentAdvisorServiceTest.java:[6,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AIInvestmentAdvisorServiceTest.java:[7,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AIInvestmentAdvisorServiceTest.java:[8,39] package org.junit.jupiter.api.extension does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AIInvestmentAdvisorServiceTest.java:[9,19] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AIInvestmentAdvisorServiceTest.java:[10,33] package org.mockito.junit.jupiter does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AIInvestmentAdvisorServiceTest.java:[16,36] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AIInvestmentAdvisorServiceTest.java:[18,2] cannot find symbol
+[ERROR]   symbol: class ExtendWith
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[4,32] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: package com.finance.model.entity
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[6,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[7,29] package org.junit.jupiter.api does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[9,63] package org.springframework.boot.test.autoconfigure.web.servlet does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[10,45] package org.springframework.boot.test.context does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[11,50] package org.springframework.boot.test.mock.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[13,44] package org.springframework.test.web.servlet does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[21,26] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[21,1] static import only from classes and interfaces
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[22,26] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[22,1] static import only from classes and interfaces
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[23,26] package org.mockito does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[23,1] static import only from classes and interfaces
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[24,59] package org.springframework.test.web.servlet.request does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[25,58] package org.springframework.test.web.servlet.result does not exist
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[27,2] cannot find symbol
+[ERROR]   symbol: class SpringBootTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[28,2] cannot find symbol
+[ERROR]   symbol: class AutoConfigureMockMvc
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[32,13] cannot find symbol
+[ERROR]   symbol:   class MockMvc
+[ERROR]   location: class com.finance.controller.TransactionControllerIntegrationTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/controller/TransactionControllerIntegrationTest.java:[40,13] cannot find symbol
+[ERROR]   symbol:   class Transaction
+[ERROR]   location: class com.finance.controller.TransactionControllerIntegrationTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[13,13] cannot find symbol
+[ERROR]   symbol: class MockitoExtension
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[16,6] cannot find symbol
+[ERROR]   symbol:   class InjectMocks
+[ERROR]   location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[19,6] cannot find symbol
+[ERROR]   symbol:   class Test
+[ERROR]   location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[28,6] cannot find symbol
+[ERROR]   symbol:   class Test
+[ERROR]   location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[35,6] cannot find symbol
+[ERROR]   symbol:   class Test
+[ERROR]   location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[43,6] cannot find symbol
+[ERROR]   symbol:   class Test
+[ERROR]   location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[50,6] cannot find symbol
+[ERROR]   symbol:   class Test
+[ERROR]   location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[58,6] cannot find symbol
+[ERROR]   symbol:   class Test
+[ERROR]   location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[66,6] cannot find symbol
+[ERROR]   symbol:   class Test
+[ERROR]   location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[74,6] cannot find symbol
+[ERROR]   symbol:   class Test
+[ERROR]   location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[82,6] cannot find symbol
+[ERROR]   symbol:   class Test
+[ERROR]   location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[89,6] cannot find symbol
+[ERROR]   symbol:   class Test
+[ERROR]   location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[97,6] cannot find symbol
+[ERROR]   symbol:   class Test
+[ERROR]   location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[103,6] cannot find symbol
+[ERROR]   symbol:   class Test
+[ERROR]   location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[110,6] cannot find symbol
+[ERROR]   symbol:   class Test
+[ERROR]   location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[117,6] cannot find symbol
+[ERROR]   symbol:   class Test
+[ERROR]   location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/AICategorizationServiceTest.java:[123,6] cannot find symbol
+[ERROR]   symbol:   class Test
+[ERROR]   location: class com.finance.service.AICategorizationServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[23,13] cannot find symbol
+[ERROR]   symbol: class MockitoExtension
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[26,6] cannot find symbol
+[ERROR]   symbol:   class Mock
+[ERROR]   location: class com.finance.service.BudgetServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[29,6] cannot find symbol
+[ERROR]   symbol:   class InjectMocks
+[ERROR]   location: class com.finance.service.BudgetServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[35,6] cannot find symbol
+[ERROR]   symbol:   class BeforeEach
+[ERROR]   location: class com.finance.service.BudgetServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[50,6] cannot find symbol
+[ERROR]   symbol:   class Test
+[ERROR]   location: class com.finance.service.BudgetServiceTest
+[ERROR] /C:/Users/kawsi/Music/Proj/src/test/java/com/finance/service/BudgetServiceTest.java:[65,6] cannot find symbol
+[ERROR]   symbol:   class Test
+[ERROR]   location: class com.finance.service.BudgetServiceTest
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

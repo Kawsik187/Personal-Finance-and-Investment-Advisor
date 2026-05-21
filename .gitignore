@@ -1,0 +1,14 @@
+node_modules/
+target/
+*.log
+.env
+.DS_Store
+__pycache__/
+*.class
+.vscode/
+.idea/
+build/
+frontend/dist/
+frontend/node_modules/
+lib/features/*/models/*.g.dart
+*.jar
